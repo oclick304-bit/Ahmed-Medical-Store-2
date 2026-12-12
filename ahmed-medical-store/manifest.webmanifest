@@ -1,0 +1,21 @@
+{
+ "name": "Ahmed Medical Store",
+ "short_name": "Ahmed Medical",
+ "start_url": "./index.html",
+ "display": "standalone",
+ "background_color": "#04231e",
+ "theme_color": "#06382f",
+ "icons": [
+  {
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

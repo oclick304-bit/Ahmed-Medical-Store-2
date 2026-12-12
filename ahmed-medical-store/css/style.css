@@ -92,3 +92,14 @@ details>summary{display:flex;justify-content:space-between;align-items:center;ga
 /* v4: roles, receipt print */
 .nav button.lk{opacity:.55}.nav button.lk svg:last-child{margin-left:auto}.dis{opacity:.55}
 @media print{@page{margin:8mm}body{background:#fff!important}body::before{display:none}#auth,#scan{display:none!important}.mc>.row:first-child{display:none}.mc{padding:0}.rc{border:0;padding:0}}
+
+
+/* Hide floating Powered by Netlify badge */
+a[href*="netlify.com"][target="_blank"],
+div[class*="netlify"],
+iframe[src*="netlify"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
